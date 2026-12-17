@@ -1,7 +1,7 @@
 <!-- Greeting -->
 # Hey there! 👋
 <!--Introduction -->
-I'm Junbo Dong, a third-year M.S. student at Southern University of Science and Technology (SUSTech), soon to join [Dexmal (原力灵机)](https://www.dexmal.com/).
+I'm Junbo Dong, an M.S. candidate at Southern University of Science and Technology (SUSTech), currently working at [Dexmal (原力灵机)](https://www.dexmal.com/).
 
 🤖 I'm passionate about **Robotics**, with a particular interest in building generalizable robotic manipulation policies.
 
@@ -11,7 +11,7 @@ I'm Junbo Dong, a third-year M.S. student at Southern University of Science and 
 - 🧠 Vision-Language-Action Models (VLAs)
 - 🧩 Action Representation & Tokenization
 - 🎨 Reinforcement Learning
-- 🎯 Generative Models
+- 🎯 ~Generative Models~
 
 ### 📝 Research
 
